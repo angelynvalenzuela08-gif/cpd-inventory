@@ -1,0 +1,514 @@
+/**
+ * Government Theme - Bagong Pilipinas Palette
+ * CPD Inventory System
+ * Official Philippine Government Colors and Styling
+ */
+
+/* Philippine Flag Colors - Official Government Palette */
+:root {
+    --philippine-blue: #0055A4;
+    --philippine-blue-dark: #003d7a;
+    --philippine-blue-light: #4A90E2;
+    --crimson-red: #BF0D3E;
+    --crimson-red-dark: #8a0a2c;
+    --crimson-red-light: #E91E63;
+    --golden-yellow: #FCD116;
+    --golden-yellow-dark: #E6B800;
+    --golden-yellow-light: #FFD54F;
+    --white: #FFFFFF;
+    
+    /* Extended Government Colors */
+    --sky-blue: #87CEEB;
+    --cobalt-blue: #0047AB;
+    --royal-blue: #4169E1;
+    --powder-blue: #B0E0E6;
+    --alice-blue: #F0F8FF;
+    
+    /* Semantic Colors */
+    --success-green: #10b981;
+    --warning-orange: #f59e0b;
+    --danger-red: #ef4444;
+    --info-blue: #3b82f6;
+    
+    /* Neutral Colors */
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-400: #9ca3af;
+    --gray-500: #6b7280;
+    --gray-600: #4b5563;
+    --gray-700: #374151;
+    --gray-800: #1f2937;
+    --gray-900: #111827;
+}
+
+/* Government Header Styles */
+.gov-header {
+    background: linear-gradient(135deg, var(--philippine-blue) 0%, var(--philippine-blue-dark) 100%);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border-bottom: 3px solid var(--crimson-red);
+}
+
+.gov-header-title {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.gov-header-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+
+/* Government Navigation */
+.gov-nav {
+    background-color: var(--white);
+    border-bottom: 2px solid var(--golden-yellow);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.gov-nav-link {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    color: var(--gray-700);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.875rem;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.gov-nav-link:hover {
+    color: var(--philippine-blue);
+    background-color: var(--alice-blue);
+}
+
+.gov-nav-link.active {
+    color: var(--philippine-blue);
+    border-bottom-color: var(--philippine-blue);
+    background-color: var(--alice-blue);
+}
+
+/* Government Sidebar */
+.gov-sidebar {
+    background: linear-gradient(180deg, var(--philippine-blue) 0%, var(--philippine-blue-dark) 100%);
+    color: var(--white);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    border-right: 3px solid var(--crimson-red);
+}
+
+.gov-sidebar-header {
+    height: 100px;
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom: none;
+    text-align: center;
+}
+
+.gov-sidebar-title {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.gov-sidebar-subtitle {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.75rem;
+}
+
+.gov-sidebar-menu {
+    padding: 1rem 0;
+}
+
+.gov-sidebar-item {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+    font-weight: 500;
+}
+
+.gov-sidebar-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    border-left-color: var(--golden-yellow);
+}
+
+.gov-sidebar-item.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: var(--white);
+    border-left-color: var(--golden-yellow);
+}
+
+.gov-sidebar-section {
+    padding: 1rem 1.5rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--golden-yellow);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Government Buttons */
+.gov-btn-primary {
+    background: linear-gradient(135deg, var(--philippine-blue) 0%, var(--philippine-blue-dark) 100%);
+    color: var(--white);
+    border: 2px solid var(--philippine-blue);
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    border-radius: 0.375rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px 0 rgba(0, 85, 164, 0.3);
+}
+
+.gov-btn-primary:hover {
+    background: linear-gradient(135deg, var(--philippine-blue-dark) 0%, #002a4d 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px 0 rgba(0, 85, 164, 0.4);
+}
+
+.gov-btn-secondary {
+    background: linear-gradient(135deg, var(--crimson-red) 0%, var(--crimson-red-dark) 100%);
+    color: var(--white);
+    border: 2px solid var(--crimson-red);
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    border-radius: 0.375rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px 0 rgba(191, 13, 62, 0.3);
+}
+
+.gov-btn-secondary:hover {
+    background: linear-gradient(135deg, var(--crimson-red-dark) 0%, #6a0822 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px 0 rgba(191, 13, 62, 0.4);
+}
+
+.gov-btn-accent {
+    background: linear-gradient(135deg, var(--golden-yellow) 0%, var(--golden-yellow-dark) 100%);
+    color: var(--gray-900);
+    border: 2px solid var(--golden-yellow);
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    border-radius: 0.375rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px 0 rgba(252, 209, 22, 0.3);
+}
+
+.gov-btn-accent:hover {
+    background: linear-gradient(135deg, var(--golden-yellow-dark) 0%, #cc9900 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px 0 rgba(252, 209, 22, 0.4);
+}
+
+/* Government Cards */
+.gov-card {
+    background: var(--white);
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid var(--gray-200);
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.gov-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.gov-card-header {
+    background: linear-gradient(135deg, var(--philippine-blue) 0%, var(--philippine-blue-dark) 100%);
+    color: var(--white);
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    border-bottom: 2px solid var(--golden-yellow);
+}
+
+.gov-card-body {
+    padding: 1.5rem;
+}
+
+.gov-card-footer {
+    background-color: var(--gray-50);
+    padding: 1rem 1.5rem;
+    border-top: 1px solid var(--gray-200);
+}
+
+/* Government Badges */
+.gov-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+}
+
+.gov-badge-primary {
+    background-color: var(--alice-blue);
+    color: var(--philippine-blue);
+}
+
+.gov-badge-secondary {
+    background-color: rgba(191, 13, 62, 0.1);
+    color: var(--crimson-red);
+}
+
+.gov-badge-success {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: var(--success-green);
+}
+
+.gov-badge-warning {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: var(--warning-orange);
+}
+
+.gov-badge-danger {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: var(--danger-red);
+}
+
+.gov-badge-accent {
+    background-color: rgba(252, 209, 22, 0.1);
+    color: var(--golden-yellow-dark);
+}
+
+/* Government Tables */
+.gov-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    border: 1px solid var(--gray-300);
+}
+
+.gov-table th {
+    background: linear-gradient(135deg, var(--philippine-blue) 0%, var(--philippine-blue-dark) 100%);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid var(--golden-yellow);
+}
+
+.gov-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--gray-200);
+    font-size: 0.875rem;
+}
+
+.gov-table tbody tr:hover {
+    background-color: var(--alice-blue);
+}
+
+/* Government Forms */
+.gov-form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--gray-300);
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    background-color: var(--white);
+}
+
+.gov-form-input:focus {
+    outline: none;
+    border-color: var(--philippine-blue);
+    box-shadow: 0 0 0 3px rgba(0, 85, 164, 0.1);
+    border-width: 2px;
+}
+
+.gov-form-select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--gray-300);
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    background-color: var(--white);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.gov-form-select:focus {
+    outline: none;
+    border-color: var(--philippine-blue);
+    box-shadow: 0 0 0 3px rgba(0, 85, 164, 0.1);
+    border-width: 2px;
+}
+
+.gov-form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gray-700);
+}
+
+/* Government Seal */
+.gov-seal {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--philippine-blue) 0%, var(--crimson-red) 50%, var(--golden-yellow) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 3px solid var(--white);
+}
+
+/* Government Footer */
+.gov-footer {
+    background-color: var(--white);
+    border-top: 3px solid var(--philippine-blue);
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.gov-footer-text {
+    color: var(--gray-600);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.gov-footer-compliance {
+    color: var(--gray-500);
+    font-size: 0.75rem;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+.gov-footer-compliance span {
+    margin: 0 0.5rem;
+    font-weight: 600;
+}
+
+.gov-footer-compliance .blue {
+    color: var(--philippine-blue);
+}
+
+.gov-footer-compliance .red {
+    color: var(--crimson-red);
+}
+
+.gov-footer-compliance .green {
+    color: var(--success-green);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .gov-nav {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .gov-sidebar {
+        width: 100%;
+        height: auto;
+    }
+    
+    .gov-card {
+        margin-bottom: 1rem;
+    }
+    
+    .gov-table {
+        font-size: 0.75rem;
+    }
+    
+    .gov-table th,
+    .gov-table td {
+        padding: 0.5rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .gov-header {
+        background: var(--white) !important;
+        color: var(--gray-900) !important;
+        border-bottom: 2px solid var(--gray-900) !important;
+    }
+    
+    .gov-nav {
+        display: none !important;
+    }
+    
+    .gov-sidebar {
+        display: none !important;
+    }
+    
+    .gov-btn-primary,
+    .gov-btn-secondary,
+    .gov-btn-accent {
+        display: none !important;
+    }
+    
+    .gov-card {
+        box-shadow: none !important;
+        border: 1px solid var(--gray-900) !important;
+    }
+    
+    .gov-table th {
+        background: var(--gray-100) !important;
+        color: var(--gray-900) !important;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .gov-nav-link,
+    .gov-sidebar-item,
+    .gov-btn-primary,
+    .gov-btn-secondary,
+    .gov-btn-accent {
+        transition: none !important;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .gov-nav-link {
+        border-bottom: 3px solid var(--gray-900);
+    }
+    
+    .gov-card {
+        border: 2px solid var(--gray-900);
+    }
+    
+    .gov-form-input,
+    .gov-form-select {
+        border: 2px solid var(--gray-900);
+    }
+}

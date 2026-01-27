@@ -1,0 +1,19 @@
+CPD Inventory System - Keyboard Shortcuts
+==========================================
+
+Shortcut			Function
+-------			--------
+Ctrl + D			Dashboard
+Ctrl + U			User Management
+Ctrl + I			Inventory
+Ctrl + R			Reports
+Ctrl + S			Settings
+Ctrl + H			Help & Support
+Ctrl + N			Notifications
+Ctrl + A			Audit Trail
+F1				Help
+F5				Refresh
+Esc				Cancel/Close
+Enter				Confirm/Submit
+Tab				Next Field
+Shift + Tab		Previous Field

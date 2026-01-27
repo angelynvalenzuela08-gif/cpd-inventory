@@ -1,0 +1,22 @@
+CPD Inventory System - Quick Reference Guide
+==========================================
+
+1. Dashboard Navigation
+   - Sidebar: Main navigation menu
+   - Top Bar: User profile and notifications
+   - Quick Stats: System overview
+
+2. User Management
+   - Add User: Create new accounts
+   - Edit User: Modify existing accounts
+   - Delete User: Remove accounts
+
+3. Inventory Control
+   - Add Item: New inventory items
+   - Stock In: Receive inventory
+   - Stock Out: Issue items
+
+4. Reports
+   - Generate: Create reports
+   - Export: Download reports
+   - Filter: Customize reports
